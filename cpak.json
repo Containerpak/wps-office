@@ -4,7 +4,7 @@
   "name": "WPS Office",
   "description": "Create and edit documents, spreadsheets and presentations.",
   "version": "11.1.0.11723",
-  "image": "ghcr.io/containerpak/wps-office@sha256:3a52de4b6688a11d60731866dfa9460bccaa96aa5ed0fb1a3f7ca7ebc4ab6e67",
+  "image": "ghcr.io/containerpak/wps-office@sha256:6d024b688f5ef92b8bace9992a51495b4d40d307fd529245d8113d01017b1152",
   "runtime_sources": [
     {
       "name": "wps-office_11.1.0.11723.XA_amd64.deb",
